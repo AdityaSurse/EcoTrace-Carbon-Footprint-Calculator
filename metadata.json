@@ -1,0 +1,6 @@
+{
+  "name": "EcoTrace: Carbon Footprint Calculator",
+  "description": "Calculate and visualize your annual carbon emissions based on transportation, diet, and energy usage. Compare your impact against global averages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
